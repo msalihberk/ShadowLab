@@ -327,6 +327,12 @@ See the [`LICENSE`](LICENSE) file for the complete license text.
 ## Author
 Developed and maintained by **Mustafa Salih Berk**.
 
+### Contact
+
+[shadowlab@msalihberk.com](mailto:shadowlab@msalihberk.com)
+
+[contact@msalihberk.com](mailto:contact@msalihberk.com)
+
 ---
 
 > [!WARNING]
